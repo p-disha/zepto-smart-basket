@@ -1,3 +1,6 @@
+# Prototype Link: 
+https://zepto-smart-basket.vercel.app/ 
+
 # Zepto Smart Basket — Capstone Prototype
 
 A working frontend prototype exploring a product hypothesis for Zepto's grocery
